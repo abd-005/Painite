@@ -40,7 +40,7 @@ Different models define **how** and **when** updates/changes are delivered durin
 
 **Waterfall vs Agile:**
 
-![Waterfall model vs Agile Model](./Images/Water_vs_Agile.png)
+![Waterfall model vs Agile Model](./images/Water_vs_Agile.png)
 
 ---
 
@@ -65,7 +65,7 @@ As businesses demand faster releases, traditional development processes struggle
 
 **DevOps** is a culture and organizational movement that improves collaboration, communication, and integration between **Development (Dev)** and **IT Operations (Ops)** teams — closing the gap that caused the problems above.
 
-![DevOps](./Images/DevOps.png)
+![DevOps](./images/DevOps.png)
 
 ### Three Pillars of Modern Applications
 
@@ -93,7 +93,7 @@ As businesses demand faster releases, traditional development processes struggle
 
 ### Modern Process Flow
 
-![DevOps Process](./Images/DevOpsProcess.png)
+![DevOps Process](./images/DevOpsProcess.png)
 
 ### Core Concepts & Tools by Category
 
